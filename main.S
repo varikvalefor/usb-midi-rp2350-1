@@ -8,6 +8,9 @@
 #define	REG_ALIAS_SET_BITS	0x2000
 #define	REG_ALIAS_CLR_BITS	0x3000
 
+#define	GPIO_PIN_MIDI0	0
+#define	GPIO_PIN_USB0	4
+
 .data
 
 .text
@@ -74,7 +77,6 @@ main_init_gpio:
 	/* DROP t[0-2] */
 
 main_sync_facki:
-
 main_lupe:
 main_lupe_tcidu:
 main_lupe_cusku:
