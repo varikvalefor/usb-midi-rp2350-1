@@ -8,8 +8,10 @@
 #define	REG_ALIAS_SET_BITS	0x2000
 #define	REG_ALIAS_CLR_BITS	0x3000
 
-#define	GPIO_PIN_MIDI0	0
-#define	GPIO_PIN_USB0	4
+#define	GPIO_PIN_MIDI_TX	0
+#define	GPIO_PIN_MIDI_RX	1
+#define	GPIO_PIN_USB_TX	4
+#define	GPIO_PIN_USB_RX	5
 
 .data
 
