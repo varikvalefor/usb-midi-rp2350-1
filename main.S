@@ -71,6 +71,8 @@ main_init_gpio:
 	#undef	gpio_max_t2
 	#undef	gpio_cur_j_t0
 
+	/* DROP t[0-2] */
+
 main_sync_facki:
 
 main_lupe:
