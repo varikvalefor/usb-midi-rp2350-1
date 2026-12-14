@@ -30,12 +30,12 @@ main_init_pins:
 	#define	resetsClr_t0	t0
 	#define	resetBits_t1	t1
 	li	resetsClr_t0,	RESETS_BASE + REG_ALIAS_CLR_BITS
-	li	t1,	(1<<RESETS_PADS_BANK0_BIT) | (1<<RESETS_IO_BANK0_BIT)
-	sw	t1,	RESETS_RESET_OFFSET(resetsClr_t0)
+	li	resetBits_t1,	(1<<RESETS_PADS_BANK0_BIT) | (1<<RESETS_IO_BANK0_BIT)
+	sw	resetBits_t1,	RESETS_RESET_OFFSET(resetsClr_t0)
 0:
 	lw	t2,	RESETS_RESET_DONE_OFFSET(resets_t0)
-	and	t2,	t2,	t1
-	bne	t2,	t1,	0b
+	and	t2,	t2,	resetBits_t1
+	bne	t2,	resetBits_t1,	0b
 
 	#define	sio_base_t0	t0
 	li	sio_base_t0,	SIO_BASE
