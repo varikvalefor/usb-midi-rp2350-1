@@ -56,6 +56,8 @@ main_init_io_fn:
 	PINIT(5)
 	#undef	PINIT
 	#undef	io_bank0_t0
+
+	/* DROP t[01] */
 main_init_gpio:
 	#define	gpio_max_t2	t2
 	#define	gpio_cur_j_t0	t0
