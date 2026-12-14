@@ -40,7 +40,7 @@ main_init_pins:
 main_init_oe:
 	#define	sio_base_t0	t0
 	li	sio_base_t0,	SIO_BASE
-	li	t1,	(1<<0) | (1<<1) | (1<<4) | (1<<5)	// UART
+	li	t1,	(1<<0) | (1<<1) | (1<<4) | (1<<5)	// UART0, UART1
 	sw	t1,	GPIO_OE_SET_OFFSET(sio_base_t0)
 	#undef	sio_base_t0
 
