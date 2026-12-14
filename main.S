@@ -35,8 +35,10 @@ main_init_pins:
 	li	resetsClr_t0,	RESETS_BASE + REG_ALIAS_CLR_BITS
 	li	resetBits_t1,	(1<<RESETS_PADS_BANK0_BIT) | (1<<RESETS_IO_BANK0_BIT)
 	sw	resetBits_t1,	RESETS_RESET_OFFSET(resetsClr_t0)
+
+	li	t0,	RESETS_BASE
 0:
-	lw	t2,	RESETS_RESET_DONE_OFFSET(resets_t0)
+	lw	t2,	RESETS_RESET_DONE_OFFSET(t0)
 	and	t2,	t2,	resetBits_t1
 	bne	t2,	resetBits_t1,	0b
 	#undef	resetBits_t1
