@@ -10,8 +10,6 @@
 
 #define	GPIO_PIN_MIDI_TX	0
 #define	GPIO_PIN_MIDI_RX	1
-#define	GPIO_PIN_USB_TX	4
-#define	GPIO_PIN_USB_RX	5
 
 .data
 
@@ -45,7 +43,7 @@ main_init_pins:
 main_init_oe:
 	#define	sio_base_t0	t0
 	li	sio_base_t0,	SIO_BASE
-	li	t1,	(1<<GPIO_PIN_MIDI_TX) | (1<<GPIO_PIN_MIDI_RX) | (1<<GPIO_PIN_USB_TX) | (1<<GPIO_PIN_USB_RX)	// UART0, UART1
+	li	t1,	(1<<GPIO_PIN_MIDI_TX) | (1<<GPIO_PIN_MIDI_RX)	// UART0
 	sw	t1,	GPIO_OE_SET_OFFSET(sio_base_t0)
 	#undef	sio_base_t0
 
@@ -57,8 +55,6 @@ main_init_io_fn:
 	#define	PINIT(x)	sw	t1,	(IO_BANK0_GPIOx_CTRL(x))(io_bank0_t0)
 	PINIT(GPIO_PIN_MIDI_TX)
 	PINIT(GPIO_PIN_MIDI_RX)
-	PINIT(GPIO_PIN_USB_TX)
-	PINIT(GPIO_PIN_USB_RX)
 	#undef	PINIT
 	#undef	io_bank0_t0
 
