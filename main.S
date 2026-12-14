@@ -36,6 +36,7 @@ main_init_pins:
 	lw	t2,	RESETS_RESET_DONE_OFFSET(resets_t0)
 	and	t2,	t2,	resetBits_t1
 	bne	t2,	resetBits_t1,	0b
+	#undef	resetBits_t1
 
 	#define	sio_base_t0	t0
 	li	sio_base_t0,	SIO_BASE
