@@ -57,7 +57,7 @@ main_init_io_fn:
 	#define	PINIT(x)	sw	t1,	(IO_BANK0_GPIOx_CTRL(x))(io_bank0_t0)
 	PINIT(GPIO_PIN_MIDI_TX)
 	PINIT(GPIO_PIN_MIDI_RX)
-	PINIT(4)
+	PINIT(GPIO_PIN_USB_TX)
 	PINIT(5)
 	#undef	PINIT
 	#undef	io_bank0_t0
