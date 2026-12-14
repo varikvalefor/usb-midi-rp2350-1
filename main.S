@@ -31,4 +31,7 @@ main_init_pins:
 main_sync_facki:
 
 main_lupe:
+main_lupe_tcidu:
+main_lupe_cusku:
+main_lupe_fanmo:
 	j	main_lupe
