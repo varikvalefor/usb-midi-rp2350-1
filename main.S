@@ -27,6 +27,24 @@ main:
 
 main_init:
 main_init_pins:
+	#define	sio_base_t0	t0
+	li	sio_base_t0,	SIO_BASE
+	li	t1,	(1<<0) | (1<<1) | (1<<4) | (1<<5)	// UART
+	sw	t1,	GPIO_OE_SET_OFFSET(sio_base_t0)
+	#undef	sio_base_t0
+
+	/* DROP t[01] */
+
+	#define	io_bank0_t0	t0
+	li	io_bank0_t0,	IO_BANK0_BASE
+	li	t1,	2	// UART
+	#define	PINIT(x)	sw	t1,	(IO_BANK0_GPIOx_CTRL(x))(io_bank0_t0)
+	PINIT(0)
+	PINIT(1)
+	PINIT(4)
+	PINIT(5)
+	#undef	PINIT
+	#undef	io_bank0_t0
 
 main_sync_facki:
 
