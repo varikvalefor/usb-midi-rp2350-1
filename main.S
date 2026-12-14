@@ -45,7 +45,7 @@ main_init_oe:
 	#undef	sio_base_t0
 
 	/* DROP t[01] */
-
+main_init_io_fn:
 	#define	io_bank0_t0	t0
 	li	io_bank0_t0,	IO_BANK0_BASE
 	li	t1,	2	// UART
