@@ -37,7 +37,7 @@ main_init_pins:
 	and	t2,	t2,	resetBits_t1
 	bne	t2,	resetBits_t1,	0b
 	#undef	resetBits_t1
-
+main_init_oe:
 	#define	sio_base_t0	t0
 	li	sio_base_t0,	SIO_BASE
 	li	t1,	(1<<0) | (1<<1) | (1<<4) | (1<<5)	// UART
