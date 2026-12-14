@@ -68,7 +68,7 @@ main_init_gpio:
 0:
 	sw	t1,	0(gpio_cur_j_t0)
 	addi	gpio_cur_j_t0,	gpio_cur_j_t0,	4
-	blt	gpio_cur_j_t0,	gpio_max_t2,	.lupe
+	blt	gpio_cur_j_t0,	gpio_max_t2,	0b
 	#undef	gpio_max_t2
 	#undef	gpio_cur_j_t0
 
