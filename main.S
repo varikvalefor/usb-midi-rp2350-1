@@ -89,6 +89,10 @@ main_init_uart_reg:
 
 	/* DROP t1 */
 main_init_uart_fifo:
+	li	t1,	(0b11 << UARTLCR_H_WLEN_BIT) // | (1 << UARTLCR_H_FEN_BIT)	// TODO: .i xu lo me'oi .FIFO. co'e cu mapti
+	sw	t1,	UARTLCR_H_OFFSET(uart_t0)
+
+	/* DROP t1 */
 main_init_uart_baud:
 main_init_uart_fmt:
 
