@@ -15,7 +15,7 @@
 
 .text
 
-.global main
+.global	main
 
 main:
 .option norvc
