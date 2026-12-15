@@ -81,6 +81,7 @@ main_init_gpio:
 
 main_init_uart:
 main_init_uart_clk:
+main_init_uart_reg:
 
 main_sync_facki:
 
