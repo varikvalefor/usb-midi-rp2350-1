@@ -89,6 +89,7 @@ main_init_uart_reg:
 	/* DROP t[01] */
 main_init_uart_fifo:
 main_init_uart_baud:
+main_init_uart_fmt:
 
 main_sync_facki:
 
