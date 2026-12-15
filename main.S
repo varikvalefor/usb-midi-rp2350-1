@@ -77,6 +77,8 @@ main_init_gpio:
 
 	/* DROP t[0-2] */
 
+main_init_uart:
+
 main_sync_facki:
 
 main_lupe:
