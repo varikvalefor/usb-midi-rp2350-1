@@ -87,7 +87,7 @@ main_init_uart_reg:
 	li	t1,	(1<<UARTCR_UARTEN_BIT) | (1 << UARTCR_RXE_BIT)
 	sw	t1,	UARTCR_OFFSET(uart_t0)
 
-	/* DROP t[1] */
+	/* DROP t1 */
 main_init_uart_fifo:
 main_init_uart_baud:
 main_init_uart_fmt:
