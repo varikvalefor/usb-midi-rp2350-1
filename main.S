@@ -80,13 +80,13 @@ main_init_gpio:
 	/* DROP t[0-2] */
 
 main_init_uart:
+	li	t0,	UARTx_BASE(0)
 main_init_uart_clk:
 main_init_uart_reg:
-	li	t0,	UARTx_BASE(0)
 	li	t1,	(1<<UARTCR_UARTEN_BIT) | (1 << UARTCR_RXE_BIT)
 	sw	t1,	UARTCR_OFFSET(t0)
 
-	/* DROP t[01] */
+	/* DROP t[1] */
 main_init_uart_fifo:
 main_init_uart_baud:
 main_init_uart_fmt:
