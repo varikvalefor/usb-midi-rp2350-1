@@ -80,16 +80,19 @@ main_init_gpio:
 	/* DROP t[0-2] */
 
 main_init_uart:
-	li	t0,	UARTx_BASE(0)
+	#define	uart_t0	t0
+	li	uart_t0,	UARTx_BASE(0)
 main_init_uart_clk:
 main_init_uart_reg:
 	li	t1,	(1<<UARTCR_UARTEN_BIT) | (1 << UARTCR_RXE_BIT)
-	sw	t1,	UARTCR_OFFSET(t0)
+	sw	t1,	UARTCR_OFFSET(uart_t0)
 
 	/* DROP t[1] */
 main_init_uart_fifo:
 main_init_uart_baud:
 main_init_uart_fmt:
+
+	#undef	uart_t0
 
 main_sync_facki:
 
