@@ -82,6 +82,11 @@ main_init_gpio:
 main_init_uart:
 main_init_uart_clk:
 main_init_uart_reg:
+	li	t0,	UARTx_BASE(0)
+	li	t1,	(1<<UARTCR_UARTEN_BIT) | (1 << UARTCR_RXE_BIT)
+	sw	t1,	UARTCR_OFFSET(t0)
+
+	/* DROP t[01] */
 
 main_sync_facki:
 
