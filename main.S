@@ -87,6 +87,7 @@ main_init_uart_reg:
 	sw	t1,	UARTCR_OFFSET(t0)
 
 	/* DROP t[01] */
+main_init_uart_fifo:
 
 main_sync_facki:
 
