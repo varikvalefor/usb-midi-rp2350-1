@@ -106,7 +106,7 @@ main_lupe_pre_dma_init:
 	#define	dma_base_t0	t0
 	li	dma_base_t0,	DMA_BASE
 	
-	li	t1,	?	// UART
+	li	t1,	UARTx_BASE(0) + UARTDR_OFFSET + (UARTDR_DATA_BIT >> 2)
 	sw	t1,	DMA_CHx_READ_ADDR_OFFSET(0)(dma_base_t0)
 
 	/* DROP t1 */
