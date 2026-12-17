@@ -116,7 +116,7 @@ main_lupe_pre_dma_init:
 
 	/* DROP t1 */
 
-	li	t1,	?
+	li	t1,	(1 << DMA_CHx_CTRL_TRIG_EN_BIT) | (0 << DMA_CHx_CTRL_TRIG_DATA_SIZE_BIT) | (0 << DMA_CHx_CTRL_TRIG_INCR_READ) | (0 << DMA_CHx_CTRL_TRIG_INCR_WRITE) | (? << DMA_CHx_CTRL_TRIG_TREQ_SEL)
 	sw	t1,	DMA_CHx_CTRL_TRIG_OFFSET(0)(dma_base_t0)
 
 	#undef	dma_base_t0
