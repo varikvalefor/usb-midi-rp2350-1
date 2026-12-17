@@ -36,7 +36,7 @@ main_init_pins:
 	li	resetsClr_t0,	RESETS_BASE + REG_ALIAS_CLR_BITS
 	li	resetBits_t1,	(1<<RESETS_PADS_BANK0_BIT) | (1<<RESETS_IO_BANK0_BIT) | (1<< RESETS_UARTx_BIT(UART_MIDI)) | (1<<RESETS_USBCTRL_BIT)
 	sw	resetBits_t1,	RESETS_RESET_OFFSET(resetsClr_t0)
-	#unef	resetsClr_t0
+	#undef	resetsClr_t0
 
 	#define	resets_t0	t0
 	li	resets_t0,	RESETS_BASE
