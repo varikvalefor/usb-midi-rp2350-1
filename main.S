@@ -10,6 +10,7 @@
 
 #define	GPIO_PIN_MIDI_TX	0
 #define	GPIO_PIN_MIDI_RX	1
+#define	UART_MIDI	0
 
 .data
 
@@ -33,7 +34,7 @@ main_init_pins:
 	#define	resetsClr_t0	t0
 	#define	resetBits_t1	t1
 	li	resetsClr_t0,	RESETS_BASE + REG_ALIAS_CLR_BITS
-	li	resetBits_t1,	(1<<RESETS_PADS_BANK0_BIT) | (1<<RESETS_IO_BANK0_BIT) | (1<< RESETS_UARTx_BIT(0)) | (1<<RESETS_USBCTRL_BIT)
+	li	resetBits_t1,	(1<<RESETS_PADS_BANK0_BIT) | (1<<RESETS_IO_BANK0_BIT) | (1<< RESETS_UARTx_BIT(UART_MIDI)) | (1<<RESETS_USBCTRL_BIT)
 	sw	resetBits_t1,	RESETS_RESET_OFFSET(resetsClr_t0)
 	#unef	resetsClr_t0
 
@@ -82,7 +83,7 @@ main_init_gpio:
 // | ni'o la'oi .main_init_uart. jai rinka lo nu lo me'oi .UART. minji cu bredi lo ka ce'u benji fi ce'u fe lo te gerna be la'oi .MIDI.
 main_init_uart:
 	#define	uart_t0	t0
-	li	uart_t0,	UARTx_BASE(0)
+	li	uart_t0,	UARTx_BASE(UART_MIDI)
 main_init_uart_clk:
 main_init_uart_reg:
 	li	t1,	(1<<UARTCR_UARTEN_BIT) | (1 << UARTCR_RXE_BIT)
@@ -110,7 +111,7 @@ main_frob:
 	#define	dma_base_t0	t0
 	li	dma_base_t0,	DMA_BASE
 	
-	li	t1,	UARTx_BASE(0) + UARTDR_OFFSET + (UARTDR_DATA_BIT >> 2)
+	li	t1,	UARTx_BASE(UART_MIDI) + UARTDR_OFFSET + (UARTDR_DATA_BIT >> 2)
 	sw	t1,	DMA_CHx_READ_ADDR_OFFSET(0)(dma_base_t0)
 
 	/* DROP t1 */
