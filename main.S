@@ -97,6 +97,8 @@ main_init_uart_fifo:
 main_init_uart_baud:
 	// TODO
 main_init_uart_fmt:
+	// TODO
+	// .i la .varik. cu jinvi le du'u zoi glibau. Sets the format .glibau. cu pagbu le so ze moi be lo'i pagbu be le velcki be tu'a la'oi .RP2350.  .i ku'i la .varik. na prane le ka ce'u birti lo du'u ma kau smuni
 
 	#undef	uart_t0
 
