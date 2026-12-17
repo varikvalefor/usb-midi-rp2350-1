@@ -95,6 +95,7 @@ main_init_uart_fifo:
 
 	/* DROP t1 */
 main_init_uart_baud:
+	// TODO
 main_init_uart_fmt:
 
 	#undef	uart_t0
