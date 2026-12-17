@@ -101,6 +101,7 @@ main_init_uart_fmt:
 
 main_sync_facki:
 
+// | ni'o la'o zoi. main_lupe .zoi. jai rinka lo su'u tcidu ko'a goi lo me'oi .MIDI. datni je cu benji lo xe fanva be ko'a lo me'oi .USB. minji ce'o cu rapli pe'a zukte tu'a la'o zoi. main_lupe .zoi.
 main_lupe:
 	// TODO: .i xu mapti fa lo me'oi .DMA. co'e pe la'o zoi. USBCTRL_DPRAM_BASE .zoi.
 main_lupe_tcidu:
