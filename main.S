@@ -56,7 +56,7 @@ main_init_oe:
 main_init_io_fn:
 	#define	io_bank0_t0	t0
 	li	io_bank0_t0,	IO_BANK0_BASE
-	li	t1,	2	// UART
+	li	t1,	2	// UART fn
 	#define	PINIT(x)	sw	t1,	(IO_BANK0_GPIOx_CTRL(x))(io_bank0_t0)
 	PINIT(GPIO_PIN_MIDI_TX)
 	PINIT(GPIO_PIN_MIDI_RX)
