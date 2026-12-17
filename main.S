@@ -102,6 +102,7 @@ main_init_uart_fmt:
 main_sync_facki:
 
 main_lupe:
+	// TODO: .i xu mapti fa lo me'oi .DMA. co'e pe la'o zoi. USBCTRL_DPRAM_BASE .zoi.
 main_lupe_tcidu:
 main_lupe_cusku:
 main_lupe_fanmo:
