@@ -85,7 +85,7 @@ main_init_uart:
 	#define	uart_t0	t0
 	li	uart_t0,	UARTx_BASE(UART_MIDI)
 main_init_uart_clk:
-main_init_uart_reg:
+main_init_uart_tolsti:
 	li	t1,	(1<<UARTCR_UARTEN_BIT) | (1 << UARTCR_RXE_BIT)
 	sw	t1,	UARTCR_OFFSET(uart_t0)
 
