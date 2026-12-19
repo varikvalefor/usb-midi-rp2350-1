@@ -99,6 +99,8 @@ main_init_uart_baud:
 	// (125 * 10 ^ 6) / 31250 = 4000
 	li	t1,	4000
 	sw	t1,	UARTIBD_OFFSET(uart_t0)
+
+	/* DROP t1 */
 main_init_uart_fmt:
 	// TODO
 	// .i la .varik. cu jinvi le du'u zoi glibau. Sets the format .glibau. cu pagbu le so ze moi be lo'i pagbu be le velcki be tu'a la'oi .RP2350.  .i ku'i la .varik. na prane le ka ce'u birti lo du'u ma kau smuni
