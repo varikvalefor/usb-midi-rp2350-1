@@ -93,7 +93,7 @@ main_init_uart_fifo:
 main_init_uart_baud:
 	// (125 * 10 ^ 6) / 31250 = 4000
 	li	t1,	4000
-	sw	t1,	UARTIBD_OFFSET(uart_t0)
+	sw	t1,	UARTIBRD_OFFSET(uart_t0)
 
 	/* DROP t1 */
 main_init_uart_tolsti:
