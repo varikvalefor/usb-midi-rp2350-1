@@ -131,4 +131,3 @@ main_frob:
 
 main_frob_stupiderr:
 	wfi
-	j	main_frob_stupiderr
