@@ -85,11 +85,6 @@ main_init_uart:
 	#define	uart_t0	t0
 	li	uart_t0,	UARTx_BASE(UART_MIDI)
 main_init_uart_clk:
-main_init_uart_tolsti:
-	li	t1,	(1<<UARTCR_UARTEN_BIT) | (1 << UARTCR_RXE_BIT)
-	sw	t1,	UARTCR_OFFSET(uart_t0)
-
-	/* DROP t1 */
 main_init_uart_fifo:
 	li	t1,	(0b11 << UARTLCR_H_WLEN_BIT) // | (1 << UARTLCR_H_FEN_BIT)	// TODO: .i xu lo me'oi .FIFO. co'e cu mapti
 	sw	t1,	UARTLCR_H_OFFSET(uart_t0)
@@ -104,6 +99,11 @@ main_init_uart_baud:
 main_init_uart_fmt:
 	// TODO
 	// .i la .varik. cu jinvi le du'u zoi glibau. Sets the format .glibau. cu pagbu le so ze moi be lo'i pagbu be le velcki be tu'a la'oi .RP2350.  .i ku'i la .varik. na prane le ka ce'u birti lo du'u ma kau smuni
+main_init_uart_tolsti:
+	li	t1,	(1<<UARTCR_UARTEN_BIT) | (1 << UARTCR_RXE_BIT)
+	sw	t1,	UARTCR_OFFSET(uart_t0)
+
+	/* DROP t1 */
 
 	#undef	uart_t0
 
