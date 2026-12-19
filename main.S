@@ -113,7 +113,7 @@ main_frob:
 	#define	dma_base_t0	t0
 	li	dma_base_t0,	DMA_BASE
 	
-	li	t1,	UARTx_BASE(UART_MIDI) + UARTDR_OFFSET + (UARTDR_DATA_BIT >> 2)	// .i li re cu jai sarcu ni'i tu'a sa'u lo valsi pe'a namcu
+	li	t1,	UARTx_BASE(UART_MIDI) + UARTDR_OFFSET + (UARTDR_DATA_BIT >> 2)	// .i jinvi le du'u li re cu jai sarcu kei fo zo'e joi tu'a sa'u lo valsi pe'a namcu
 	sw	t1,	DMA_CHx_READ_ADDR_OFFSET(0)(dma_base_t0)
 
 	/* DROP t1 */
