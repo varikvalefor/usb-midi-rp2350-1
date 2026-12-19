@@ -96,6 +96,7 @@ main_init_uart_fifo:
 
 	/* DROP t1 */
 main_init_uart_baud:
+	// (125 * 10 ^ 6) / 31250 = 4000
 	// TODO
 main_init_uart_fmt:
 	// TODO
