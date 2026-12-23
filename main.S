@@ -71,7 +71,7 @@ main_init_gpio:
 	#define	PADCFG_SIZE	(PADS_BANK0_GPIOx_OFFSET(1) - PADS_BANK0_GPIOx_OFFSET(0))
 	li	gpio_cur_j_t0,	(PADS_BANK0_BASE + PADS_BANK0_GPIOx_OFFSET(0) + REG_ALIAS_CLR_BITS)
 	li	t1,	1 << PADS_BANK0_ISO_BIT
-	addi	gpio_max_t2,	gpio_cur_j_t0,	4 * 32 - 4
+	addi	gpio_max_t2,	gpio_cur_j_t0,	PADCFG_SIZE * 32 - PADCFG_SIZE
 0:
 	sw	t1,	0(gpio_cur_j_t0)
 	addi	gpio_cur_j_t0,	gpio_cur_j_t0,	PADCFG_SIZE
