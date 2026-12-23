@@ -80,7 +80,7 @@ main_init_gpio:
 
 	/* DROP t[0-2] */
 
-// | ni'o la'oi .main_init_uart. jai rinka lo nu lo me'oi .UART. minji cu bredi lo ka ce'u benji fi ce'u fe lo te gerna be la'oi .MIDI.
+// | ni'o la'o zoi. main_init_uart .zoi. jai rinka lo nu lo me'oi .UART. minji cu bredi lo ka ce'u benji fi ce'u fe lo te gerna be la'oi .MIDI.
 main_init_uart:
 	#define	uart_t0	t0
 	li	uart_t0,	UARTx_BASE(UART_MIDI)
