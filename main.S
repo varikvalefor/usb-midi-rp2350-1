@@ -68,8 +68,8 @@ main_init_io_fn:
 main_init_gpio:
 	#define	gpio_max_t2	t2
 	#define	gpio_cur_j_t0	t0
-	li	t1,	1 << PADS_BANK0_ISO_BIT
 	li	gpio_cur_j_t0,	(PADS_BANK0_BASE + PADS_BANK0_GPIOx_OFFSET(0) + REG_ALIAS_CLR_BITS)
+	li	t1,	1 << PADS_BANK0_ISO_BIT
 	addi	gpio_max_t2,	gpio_cur_j_t0,	4 * 32 - 4
 0:
 	sw	t1,	0(gpio_cur_j_t0)
