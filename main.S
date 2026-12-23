@@ -73,7 +73,7 @@ main_init_gpio:
 	addi	gpio_max_t2,	gpio_cur_j_t0,	4 * 32 - 4
 0:
 	sw	t1,	0(gpio_cur_j_t0)
-	addi	gpio_cur_j_t0,	gpio_cur_j_t0,	4
+	addi	gpio_cur_j_t0,	gpio_cur_j_t0,	PADS_BANK0_GPIOx_OFFSET(1) - PADS_BANK0_GPIOx_OFFSET(0)
 	blt	gpio_cur_j_t0,	gpio_max_t2,	0b
 	#undef	gpio_max_t2
 	#undef	gpio_cur_j_t0
