@@ -34,7 +34,7 @@ main_init_pins:
 	#define	resetsClr_t0	t0
 	#define	resetBits_t1	t1
 	li	resetsClr_t0,	RESETS_BASE + REG_ALIAS_CLR_BITS
-	li	resetBits_t1,	(1<<RESETS_PADS_BANK0_BIT) | (1<<RESETS_IO_BANK0_BIT) | (1<< RESETS_UARTx_BIT(UART_MIDI)) | (1<<RESETS_USBCTRL_BIT)
+	li	resetBits_t1,	(1<<RESETS_PADS_BANK0_BIT) | (1<<RESETS_IO_BANK0_BIT) | (1 << RESETS_UARTx_BIT(UART_MIDI)) | (1<<RESETS_USBCTRL_BIT)
 	sw	resetBits_t1,	RESETS_RESET_OFFSET(resetsClr_t0)
 	#undef	resetsClr_t0
 
@@ -127,7 +127,7 @@ main_frob:
 
 	/* DROP t1 */
 
-	li	t1,	(1 << DMA_CHx_CTRL_TRIG_EN_BIT) | (0 << DMA_CHx_CTRL_TRIG_DATA_SIZE_BIT) | (0 << DMA_CHx_CTRL_TRIG_INCR_READ_BIT) | (0 << DMA_CHx_CTRL_TRIG_INCR_WRITE_BIT) | (? << DMA_CHx_CTRL_TRIG_TREQ_SEL_BIT)
+	li	t1,	(1 << DMA_CHx_CTRL_TRIG_EN_BIT) | (0 << DMA_CHx_CTRL_TRIG_DATA_SIZE_BIT) | (0 << DMA_CHx_CTRL_TRIG_INCR_READ_BIT) | (0 << DMA_CHx_CTRL_TRIG_INCR_WRITE_BIT) | (0 << DMA_CHx_CTRL_TRIG_TREQ_SEL_BIT)
 	sw	t1,	DMA_CHx_CTRL_TRIG_OFFSET(0)(dma_base_t0)
 
 	#undef	dma_base_t0
