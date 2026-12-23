@@ -97,7 +97,7 @@ main_init_uart_baud:
 
 	/* DROP t1 */
 main_init_uart_tolsti:
-	li	t1,	(1<<UARTCR_UARTEN_BIT) | (1 << UARTCR_RXE_BIT)
+	li	t1,	(1 << UARTCR_UARTEN_BIT) | (1 << UARTCR_RXE_BIT)
 	sw	t1,	UARTCR_OFFSET(uart_t0)
 
 	/* DROP t1 */
