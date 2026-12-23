@@ -46,6 +46,8 @@ main_init_pins:
 	bne	t2,	resetBits_t1,	0b
 	#undef	resetBits_t1
 	#undef	resets_t0
+
+	/* DROP t[0-2] */
 main_init_oe:
 	#define	sio_base_t0	t0
 	li	sio_base_t0,	SIO_BASE
