@@ -48,7 +48,7 @@ main_init_pins:
 	#undef	resets_t0
 
 	/* DROP t[0-2] */
-main_init_oe:
+main_init_oe_in:
 	#define	sio_base_t0	t0
 	li	sio_base_t0,	SIO_BASE
 	li	t1,	(1<<GPIO_PIN_MIDI_TX)
