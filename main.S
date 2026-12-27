@@ -112,6 +112,7 @@ main_init_uart_tolsti:
 
 main_sync_facki:
 	// TODO: .i xu sarcu
+	//       .i xu lo me'oi .UART. minji cu zmiku lo su'u facki pe'a
 
 // | ni'o la'o zoi. main_frob .zoi. jai rinka lo su'u tcidu ko'a goi lo me'oi .MIDI. datni je cu benji lo xe fanva be ko'a lo me'oi .USB. minji ce'o cu rapli pe'a zukte tu'a la'o zoi. main_lupe .zoi.
 // .i ku'i la .varik. na birti lo du'u xu kau lo me'oi .DMA. co'e cu banzuka
